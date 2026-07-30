@@ -26,7 +26,7 @@ export const founderSchema: Record<string, unknown> = {
   "@type": "Person",
   "@id": "https://www.presholGlobal.org/#david-ademide-adebanjo",
   "name": "David Ademide Adebanjo",
-  "url": "https://www.presholGlobal.org/#founder",
+  "url": "https://www.presholGlobal.org/founder",
   "image": "https://www.presholGlobal.org/preshol-founder.jpeg",
   "jobTitle": "Founder & Executive Director",
   "description": "David Ademide Adebanjo is a Nigerian public health advocate, mental health educator, UN SDGs Ambassador, youth development leader, and social entrepreneur. He is the Founder and Executive Director of Preshol Global.",

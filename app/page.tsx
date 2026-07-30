@@ -1,7 +1,6 @@
 import Navbar from '@/components/Navbar';
 import HeroSlider from '@/components/HeroSlider';
 import Mission from '@/components/Mission';
-import Founder from '@/components/Founder';
 import ImpactStats from '@/components/ImpactStats';
 import Programs from '@/components/Programs';
 import Footprint from '@/components/Footprint';
@@ -20,7 +19,6 @@ export default function Home() {
       <main id="main">
         <HeroSlider />
         <Mission />
-        <Founder />
         <ImpactStats />
         <Programs />
         <Footprint />

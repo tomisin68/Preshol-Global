@@ -3,10 +3,16 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const pathname = usePathname();
+
+  // Only the home page opens on a dark hero. Inner pages start on cream, where
+  // the transparent nav's white text would be unreadable, so keep it solid.
+  const solid = scrolled || pathname !== '/';
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -25,9 +31,9 @@ export default function Navbar() {
 
   return (
     <>
-      <nav id="navbar" className={scrolled ? 'scrolled' : undefined} aria-label="Main navigation">
+      <nav id="navbar" className={solid ? 'scrolled' : undefined} aria-label="Main navigation">
         <div className="nav-inner">
-          <a href="#" className="nav-logo" aria-label="Preshol Global Home">
+          <Link href="/" className="nav-logo" aria-label="Preshol Global Home">
             <div className="nav-logo-mark" aria-hidden="true">
               <Image
                 src="/logo.png"
@@ -40,11 +46,11 @@ export default function Navbar() {
             <span className="nav-logo-text">
               Preshol <span>Global</span>
             </span>
-          </a>
+          </Link>
 
           <div className="nav-links" role="menubar">
             <a href="/#mission" role="menuitem">About</a>
-            <a href="/#founder" role="menuitem">Founder</a>
+            <Link href="/founder" role="menuitem">Founder</Link>
             <a href="/#programs" role="menuitem">Programs</a>
             <a href="/#footprint" role="menuitem">Footprint</a>
             <a href="/#gallery" role="menuitem">Gallery</a>
@@ -68,7 +74,7 @@ export default function Navbar() {
       {/* Mobile Menu */}
       <nav className={`mobile-menu${mobileOpen ? ' open' : ''}`} id="mobileMenu" aria-label="Mobile navigation">
         <a href="/#mission" onClick={closeMobile}>About</a>
-        <a href="/#founder" onClick={closeMobile}>Founder</a>
+        <Link href="/founder" onClick={closeMobile}>Founder</Link>
         <a href="/#programs" onClick={closeMobile}>Programs</a>
         <a href="/#footprint" onClick={closeMobile}>Footprint</a>
         <a href="/#gallery" onClick={closeMobile}>Gallery</a>
