@@ -7,7 +7,7 @@ export default function Founder() {
 
         <div className="founder-header reveal">
           <span className="section-tag">About the Founder</span>
-          <h2 id="founder-heading">Meet the Man Behind <em>Preshol Global</em></h2>
+          <h1 id="founder-heading">Meet the Man Behind <em>Preshol Global</em></h1>
         </div>
 
         <div className="founder-layout">
@@ -18,7 +18,7 @@ export default function Founder() {
                 <Image
                   src="/preshol-founder.jpeg"
                   alt="David Ademide Adebanjo, Founder and Executive Director of Preshol Global"
-                  loading="lazy"
+                  priority
                   width={828}
                   height={938}
                 />
@@ -112,7 +112,7 @@ export default function Founder() {
               His long-term aspiration is to position Preshol Global as one of Africa&apos;s leading organisations for mental health, public health, youth leadership, and sustainable development, contributing to the achievement of the Sustainable Development Goals and the aspirations of Africa&apos;s Agenda 2063 through innovative, community-driven solutions.
             </p>
 
-            <a href="#contact" className="btn-primary" style={{ marginTop: '.5rem' }}>Connect With Our Founder</a>
+            <a href="/#contact" className="btn-primary" style={{ marginTop: '.5rem' }}>Connect With Our Founder</a>
           </div>
 
         </div>

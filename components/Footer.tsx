@@ -36,7 +36,7 @@ export default function Footer() {
             <ul>
               <li><a href="/">Home</a></li>
               <li><a href="/#mission">About Us</a></li>
-              <li><a href="/#founder">About the Founder</a></li>
+              <li><a href="/founder">About the Founder</a></li>
               <li><a href="/#programs">Programs &amp; Events</a></li>
               <li><a href="/#footprint">Global Footprint</a></li>
               <li><a href="/#gallery">Photo Gallery</a></li>

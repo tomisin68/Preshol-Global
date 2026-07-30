@@ -22,7 +22,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
     priority: 0.9,
   },
   {
-    url: `${BASE_URL}/#founder`,
+    url: `${BASE_URL}/founder`,
     lastModified: new Date(),
     changeFrequency: "monthly",
     priority: 0.9,
